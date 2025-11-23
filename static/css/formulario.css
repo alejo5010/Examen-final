@@ -1,0 +1,118 @@
+/* static/css/estilosForm.css */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+.container {
+    width: 90%;
+    max-width: 450px;
+    padding: 25px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Cuadro flotante para formularios */
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+input[type="text"], input[type="number"], input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+button[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #eee;
+    margin: 15px 0;
+}
+
+/* Estilos de Resultados del Ejercicio 1 */
+.resultado-box {
+    margin-top: 25px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+
+.total-final {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #28a745; /* Verde */
+}
+
+/* Estilos de Mensajes de Login (Ejercicio 2) */
+.acceso-ok {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #28a745; /* Verde para éxito */
+    text-align: center;
+    padding: 10px;
+    border: 1px solid #28a745;
+    background-color: #e2f0d9;
+    border-radius: 4px;
+}
+
+.acceso-error {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #dc3545; /* Rojo para error */
+    text-align: center;
+    padding: 10px;
+    border: 1px solid #dc3545;
+    background-color: #f8d7da;
+    border-radius: 4px;
+}
+
+/* Botón Volver al Menú */
+.menu-button {
+    display: block;
+    width: 100%;
+    text-align: center;
+    margin-top: 20px;
+    padding: 10px 15px;
+    background-color: #007bff; /* AZUL */
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+.menu-button:hover {
+    background-color: #0056b3; /* AZUL OSCURO */
+}

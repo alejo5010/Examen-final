@@ -1,0 +1,59 @@
+/* static/css/Menu.css */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Centrado vertical */
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4; /* Fondo del body */
+}
+
+.container {
+    max-width: 450px;
+    padding: 30px;
+    background-color: #fff; /* Fondo blanco para la caja principal */
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* Efecto flotante */
+    text-align: center;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 25px;
+}
+
+.button-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.button1, .button2 {
+    /* Estilos base de los botones */
+    display: block;
+    padding: 15px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+/* Colores Solicitados */
+.button1 {
+    background-color: #007bff; /* azul */
+}
+
+.button2 {
+    background-color: #007bff; /* Azul */
+}
+
+.button1:hover {
+    background-color: #1e7e34;
+}
+
+.button2:hover {
+    background-color: #0056b3;
+}
